@@ -12,7 +12,7 @@ const serviceCatalogue = JSON.parse(fs.readFileSync("./serviceCatalogue.json", "
 
 // Example guide questions
 const guides = {
-  "Laptop Purchase Guide": [
+  "Computer Support": [
     { id: 1, question: "What is your primary use for the laptop?" },
     { id: 2, question: "What is your budget range?" },
     { id: 3, question: "Do you prefer a specific brand?" },
@@ -27,7 +27,7 @@ const guides = {
 
 // Example mapping logic
 // function mapAnswersToService(guideName, answers) {
-//   if (guideName === "Laptop Purchase Guide" && answers["Do you need extended warranty?"] === "Yes") {
+//   if (guideName === "Computer Support" && answers["Do you need extended warranty?"] === "Yes") {
 //     return "Computer Support"; // Must match one of your serviceCatalogue "value"
 //   }
 //   // Default fallback
@@ -36,7 +36,7 @@ const guides = {
 
 
 function mapAnswersToService(guideName, answers) {
-  if (guideName === "Laptop Purchase Guide") {
+  if (guideName === "Computer Support") {
     if (
       answers["What is your primary use for the laptop?"] === "Office work" &&
       answers["What is your budget range?"] === "50000 INR" &&
